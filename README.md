@@ -2,8 +2,6 @@
 
 I’m a **BCA student in my 7th semester** based in **Lokanthali, Bhaktapur, Nepal**. I enjoy learning how software works and how to make it easier for people to use.
 
-I’m currently exploring **software quality assurance and testing**, **UI/UX design**, and **web development**. I’m looking for an internship where I can learn from a team and contribute to real projects.
-
 ## About me
 
 - 🎓 Studying Bachelor of Computer Applications (BCA)
