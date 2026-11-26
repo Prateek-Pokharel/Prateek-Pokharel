@@ -14,7 +14,7 @@ I’m currently exploring **software quality assurance and testing**, **UI/UX de
 
 ## Technologies I’ve studied
 
-- **Programming languages:** C, C++, Java
+- **Programming languages:** C, C++, Java, #C
 - **Other areas:** Databases, web technologies
 
 ## Coursework projects
